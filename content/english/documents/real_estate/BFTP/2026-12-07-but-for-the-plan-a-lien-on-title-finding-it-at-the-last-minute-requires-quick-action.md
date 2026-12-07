@@ -24,6 +24,7 @@ After several days of discussions and negotiations, Thomas was able to convince 
 
 But for the Plan, and a creative approach to solving the lien problem, potentially costly litigation was avoided.
 
-Submitted by Thomas Thamarappallil
-Staff Lawyer
-Windsor Staff Office
+*Submitted by Thomas Thamarappallil*\
+*Staff Lawyer*\
+*Windsor Staff Office*\
+*﻿December 7, 2026*
